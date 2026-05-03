@@ -1,0 +1,67 @@
+/*****************************************
+* Estilos para la aplicación de To-Do List
+*****************************************/
+
+/**********************
+* Contenedor cards(div)
+**********************/
+#input-container {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px; /* Bordes redondeados */
+    padding: 20px;
+    display: flex;
+    gap: 10px; /* Espacio entre el input y el botón */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+/*************************** 
+* Input para ingresar tareas 
+***************************/
+#task-input {
+    flex-grow: 1; /* Hace que el input ocupe todo el ancho posible */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    outline: none; /* Quita el borde azul feo al hacer click */
+}
+
+#task-input:focus {
+    border-color: #007bff; /* Cambia de color cuando vas a escribir */
+}
+
+/*****************
+* Botón principal 
+****************/
+#add-task-button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#add-task-button:hover {
+    background-color: #0056b3;
+}
+
+/*****************
+* Lista de tareas 
+****************/
+#task-list li {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px; /* Bordes redondeados */
+    padding: 15px;
+    display: flex;
+    justify-content: space-between; /* Texto a la izquierda, botón a la derecha */
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Sombra suave */
+    transition: transform 0.2s; /* Efecto al pasar el mouse */
+}
+
+#task-list li:hover {
+    transform: scale(1.02); /* Se agranda penitas al pasar el mouse */
+}
